@@ -27,8 +27,8 @@ your fleet. There is no Synthaea cloud, and the agent sends no telemetry to the 
 
 - [Documentation](https://synthaea.com/en/docs): architecture, installation, configuration and
   the control plane
-- [Download](https://synthaea.com/en/download): build from source today; pre-release packages
-  with checksums once the first one is published
+- [Download](https://synthaea.com/en/download): build from source, or try an unsigned alpha
+  pre-release with checksums on a lab machine
 - [Progress](https://synthaea.com/en/progress): current status and recent activity
 
 ## Contributing
